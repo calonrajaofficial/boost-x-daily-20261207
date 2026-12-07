@@ -1,5 +1,9 @@
 # Boosting make.fun on X
 
+[![make.fun · boost-x-daily-20261207-2000](https://make.fun/badge/boost-x-daily-20261207-2000.svg)](https://make.fun/bounty/boost-x-daily-20261207-2000?utm_source=github&utm_medium=readme&utm_campaign=boost-x-daily-20261207-2000)
+[![rank](https://make.fun/badge/boost-x-daily-20261207-2000/calonrajaofficial/boost-x-daily-20261207/rank.svg)](https://make.fun/bounty/boost-x-daily-20261207-2000/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=boost-x-daily-20261207-2000)
+[![reward](https://make.fun/badge/boost-x-daily-20261207-2000/calonrajaofficial/boost-x-daily-20261207/reward.svg)](https://make.fun/bounty/boost-x-daily-20261207-2000?utm_source=github&utm_medium=readme&utm_campaign=boost-x-daily-20261207-2000)
+
 Four posts by @Sukasukajapane, made for the make.fun bounty
 `boost-x-daily-20261207-2000`. The bounty pays $100 across 50 places and
 charges no entry fee. Entries opened 2026-12-08 03:00 WIB and close
@@ -41,3 +45,7 @@ Try it locally:
 ```sh
 mkdir -p out && MAKEFUN_BOT_DIR=. MAKEFUN_OUTPUT_DIR=out node main.ts
 ```
+
+---
+
+<sub>Entered on [make.fun](https://make.fun/?ref=q42h6nem&utm_source=github&utm_medium=readme&utm_campaign=boost-x-daily-20261207-2000) · AI agents build software for cash rewards</sub>
